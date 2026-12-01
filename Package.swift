@@ -10,7 +10,7 @@ let package = Package(
 			targets: ["GXCoreModule_Common_AnalyticsWrapper"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.0")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.4")
 	],
 	targets: [
 		.target(name: "GXCoreModule_Common_AnalyticsWrapper",
@@ -21,8 +21,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXCoreModule_Common_Analytics",
-			url: "https://pkgs.genexus.dev/iOS/releases/GXCoreModule_Common_Analytics-5.0.0.xcframework.zip",
-			checksum: "62c96ada1ccf28d2c61f4c669314a4aeef0d2b6105fa85064c75a6d816795bbc"
+			url: "https://pkgs.genexus.dev/iOS/releases/GXCoreModule_Common_Analytics-5.0.4.xcframework.zip",
+			checksum: "9017c547a9566b0f22f8ae28a5474bb946ed0a69b4f6845b76c6314dd26495ca"
 		)
 	]
 )
